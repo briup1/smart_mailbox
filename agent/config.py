@@ -20,8 +20,11 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
-    # OpenAI API Key（必填）
-    openai_api_key: str
+    # LLM API Base URL（必填）
+    base_url: str
+
+    # LLM API Key（必填）
+    api_key: str
 
     # Agent 服务端口
     port: int = 8900
@@ -29,8 +32,11 @@ class Settings(BaseSettings):
     # API 超时时间（秒）
     timeout: int = 10
 
-    # LLM 模型名称（DeepAgents 格式：provider:model）
-    model_name: str = "openai:gpt-4o-mini"
+    # LLM 模型名称
+    model_name: str = "deepseek-chat"
+
+    # LLM 温度参数
+    llm_temperature: float = 0.3
 
     # 置信度阈值（低于此值不执行移动，仅打标签）
     confidence_threshold: float = 0.7

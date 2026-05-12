@@ -4,6 +4,10 @@ import re
 from typing import Optional
 
 from deepagents import create_deep_agent
+from langchain_anthropic import ChatAnthropic
+from langchain_core.language_models import BaseChatModel
+from langchain_deepseek import ChatDeepSeek
+from langchain_openai import ChatOpenAI
 
 from agent.config import settings
 from agent.models import Action, ClassifyRequest, ClassifyResponse, SkillResult
@@ -11,6 +15,55 @@ from agent.prompt_builder import build_system_prompt, format_email_content
 from agent.skill_loader import SkillMetadata, load_skills
 
 logger = logging.getLogger(__name__)
+
+
+class _PatchedChatDeepSeek(ChatDeepSeek):
+
+    def _get_request_payload(self, input_, *, stop=None, **kwargs):
+        payload = super()._get_request_payload(input_, stop=stop, **kwargs)
+        if not isinstance(input_, list):
+            input_ = list(input_) if hasattr(input_, "__iter__") else [input_]
+        payload_msgs = payload.get("messages", [])
+        for i, msg_dict in enumerate(payload_msgs):
+            if msg_dict.get("role") != "assistant" or i >= len(input_):
+                continue
+            rc = getattr(input_[i], "additional_kwargs", {}).get("reasoning_content")
+            if rc:
+                msg_dict["reasoning_content"] = rc
+        return payload
+
+
+def _make_llm(base_url: str, api_key: str, model: str, timeout: int) -> BaseChatModel:
+    if "deepseek" in model.lower():
+        return _PatchedChatDeepSeek(
+            api_base=base_url,
+            api_key=api_key,
+            model=model,
+            temperature=settings.llm_temperature,
+            timeout=timeout,
+            reasoning_effort="low",
+            extra_body={"thinking": {"type": "enabled"}},
+        )
+
+    if "claude" in model.lower():
+        anthropic_base_url = base_url.rstrip("/")
+        if anthropic_base_url.endswith("/v1"):
+            anthropic_base_url = anthropic_base_url[:-3]
+        return ChatAnthropic(
+            base_url=anthropic_base_url,
+            api_key=api_key,
+            model=model,
+            temperature=settings.llm_temperature,
+            timeout=timeout,
+        )
+
+    return ChatOpenAI(
+        base_url=base_url,
+        api_key=api_key,
+        model=model,
+        temperature=settings.llm_temperature,
+        timeout=timeout,
+    )
 
 
 def _extract_json_from_response(text: str) -> dict:
@@ -94,8 +147,15 @@ class AgentService:
 
         self._system_prompt = build_system_prompt(self._skills)
 
-        self._agent = create_deep_agent(
+        llm = _make_llm(
+            base_url=settings.base_url,
+            api_key=settings.api_key,
             model=settings.model_name,
+            timeout=settings.timeout,
+        )
+
+        self._agent = create_deep_agent(
+            model=llm,
             system_prompt=self._system_prompt,
             skills=[settings.skills_dir],
         )
