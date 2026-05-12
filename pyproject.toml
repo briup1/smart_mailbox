@@ -1,0 +1,14 @@
+[project]
+name = "smart-mailbox"
+version = "0.1.0"
+description = "Thunderbird 邮箱智能处理插件 - Agent HTTP 服务"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "deepagents>=0.1.0",
+    "python-dotenv>=1.1.0",
+    "pydantic-settings>=2.8.0",
+    "langchain-openai>=1.2.1",
+]

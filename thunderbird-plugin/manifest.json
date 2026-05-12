@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Mailbox",
+  "description": "智能邮件分类处理插件 - 自动分类海运/广告/其他邮件",
+  "version": "0.1.0",
+  "author": "Smart Mailbox Team",
+  "applications": {
+    "gecko": {
+      "id": "smart-mailbox@example.com",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": [
+    "messagesRead",
+    "accountsRead",
+    "storage"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Smart Mailbox"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  }
+}
