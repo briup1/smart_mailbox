@@ -1,0 +1,112 @@
+[
+  {
+    "message_id": "ad-001",
+    "from": "deals@alibaba.com",
+    "subject": "618大促！全球采购季最高50%OFF",
+    "body": "亲爱的用户，阿里巴巴国际站618大促火热进行中！全球供应商参与，覆盖电子产品、家居用品、服装等品类。新用户首单立减$50。限时优惠，立即抢购！点击这里查看更多。如不需要请退订。",
+    "received_at": "2026-05-11T07:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-002",
+    "from": "promotions@fedex.com",
+    "subject": "FedEx 新用户专享：首单运费5折",
+    "body": "尊敬的客户，FedEx为新注册用户提供首单运费5折优惠！无需优惠码，自动生效。有效期至2026年6月30日。立即注册享受优惠。已有账号？立即登录使用。退订请点击。",
+    "received_at": "2026-05-12T08:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-003",
+    "from": "newsletter@logistics-weekly.com",
+    "subject": "Logistics Weekly Digest: New Regulations Impacting Shipping",
+    "body": "Welcome to Logistics Weekly!\n\nThis week's top stories:\n1. New IMO 2026 regulations - what you need to know\n2. Port congestion eases across Asia\n3. Interview: Digital transformation in freight forwarding\n\nSponsored by CargoTech Solutions.\n\nTo unsubscribe, click here.\n\nRead online | Manage preferences",
+    "received_at": "2026-05-13T09:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-004",
+    "from": "offers@shipcloud.pro",
+    "subject": "ShipCloud Pro - 您的智能物流管理平台，免费试用30天",
+    "body": "管理您的海运、空运和陆运货物的最智能方式。ShipCloud Pro 为您提供实时追踪、自动化文档处理和智能分析。\n\n特色功能：\n- 多承运商比价\n- 自动订舱提醒\n- 智能预警系统\n\n限时免费试用30天，无需信用卡。立即开始！\n退订",
+    "received_at": "2026-05-14T10:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-005",
+    "from": "marketing@cargospotter.com",
+    "subject": "Meet CargoSpotter at Transport Logistic 2026 Munich",
+    "body": "Dear Industry Partner,\n\nCargoSpotter is proud to announce our participation at Transport Logistic 2026 in Munich!\n\nVisit us at Booth B3-456 to see live demos of our AI-powered cargo matching platform.\n\nExclusive trade show offer: Register on-site for 20% off annual plans.\n\nSee you in Munich!\n\nUnsubscribe | Privacy Policy",
+    "received_at": "2026-05-15T11:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-006",
+    "from": "newsletter@trade-finance-insider.com",
+    "subject": "Trade Finance Insider - May 2026 Issue",
+    "body": "TRADE FINANCE INSIDER\nMay 2026 | Issue #89\n\nIn this issue:\n- Letter of Credit trends in Southeast Asia\n- How blockchain is changing trade finance\n- Expert Q&A: Mitigating payment risks\n\nThis newsletter is brought to you by Global Trade Bank.\n\nTo stop receiving these emails, unsubscribe here.",
+    "received_at": "2026-05-16T12:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-007",
+    "from": "ads@container-auction.com",
+    "subject": "二手集装箱拍卖 - 上海港 6月专场",
+    "body": "上海港二手集装箱拍卖会\n\n拍卖日期：2026年6月15日\n地点：上海港外高桥堆场\n\n可拍集装箱：\n- 20GP x 150 个，起拍价 ¥8,000\n- 40HC x 80 个，起拍价 ¥12,000\n- 40HR x 30 个，起拍价 ¥15,000\n\n所有集装箱均经过验箱认证。提前注册可享保证金优惠。\n\nVIP客户可加微信咨询：container-auction-vip\n\n退订",
+    "received_at": "2026-05-17T07:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-008",
+    "from": "info@dcl-duties.com",
+    "subject": "DCL Customs Brokerage - Save 30% on Customs Clearance",
+    "body": "Are you overpaying for customs clearance?\n\nDCL Customs Brokerage offers:\n- Same-day filing for all US ports\n- Duty drawback services\n- Compliance audits\n- 30% lower fees than industry average\n\nSwitch to DCL and save. First 5 clearances FREE!\n\nThis is a promotional email. Unsubscribe.",
+    "received_at": "2026-05-18T08:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-009",
+    "from": "events@shipping-summit.com",
+    "subject": "Register Now: Asia Shipping Summit 2026 - Early Bird Ends Soon",
+    "body": "ASIA SHIPPING SUMMIT 2026\nJune 28-30, 2026 | Marina Bay Sands, Singapore\n\nJoin 1,500+ industry leaders for the premier shipping conference in Asia.\n\nKeynote Speakers:\n- CEO, ONE Line\n- Managing Director, PSA International\n- Head of Trade, WTO\n\nEarly Bird Registration closes May 31!\n\nRegister at: www.shipping-summit.com/register\n\nTo unsubscribe, click here.",
+    "received_at": "2026-05-19T09:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "ad-010",
+    "from": "promo@maritime-software.com",
+    "subject": "Free Webinar: Digitalizing Your Shipping Operations",
+    "body": "You're invited to our free webinar!\n\nTitle: Digitalizing Your Shipping Operations - A Practical Guide\nDate: June 5, 2026\nTime: 2:00 PM SGT\nDuration: 45 min + Q&A\n\nWhat you'll learn:\n- Automating document workflows\n- Real-time fleet tracking\n- AI-powered route optimization\n\nRegister for free: [Link]\n\nHosted by MaritimeSoft Inc.\n\nUnsubscribe | Privacy Policy",
+    "received_at": "2026-05-20T10:00:00Z",
+    "expected": {
+      "category": "advertisement",
+      "min_confidence": 0.7
+    }
+  }
+]

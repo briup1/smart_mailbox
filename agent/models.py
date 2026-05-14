@@ -8,6 +8,15 @@ from typing import Literal, Optional
 from pydantic import BaseModel, Field
 
 
+class ClassifyOutput(BaseModel):
+    """Agent 结构化输出，通过 response_format 约束 LLM 输出 schema。"""
+
+    category: Literal["shipping", "advertisement", "other"]
+    confidence: float = Field(ge=0.0, le=1.0)
+    matched_skill: Optional[str] = None
+    skill_data: Optional[dict] = None
+
+
 class ClassifyRequest(BaseModel):
     """邮件分类请求。"""
 
@@ -48,6 +57,30 @@ class ClassifyResponse(BaseModel):
     error: Optional[str] = None
 
 
+class ChatMessage(BaseModel):
+    """Agent 对话消息。"""
+
+    role: str
+    content: str | None = None
+    tool_calls: list[dict] | None = None
+    tool_call_id: str | None = None
+    name: str | None = None
+
+
+class ChatRequest(BaseModel):
+    """Agent 对话请求。"""
+
+    message: str
+    thread_id: str | None = None
+
+
+class ChatResponse(BaseModel):
+    """Agent 对话响应。"""
+
+    thread_id: str
+    messages: list[ChatMessage]
+
+
 class HealthResponse(BaseModel):
     """健康检查响应。"""
 
@@ -55,3 +88,6 @@ class HealthResponse(BaseModel):
     version: str = "0.1.0"
     skills_loaded: int = 0
     api_status: str = "unknown"
+    llm_model: str = ""
+    uptime_seconds: int = 0
+    queue_depth: int = 0

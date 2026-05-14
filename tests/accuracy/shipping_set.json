@@ -1,0 +1,242 @@
+[
+  {
+    "message_id": "shipping-001",
+    "from": "booking@cosco.com",
+    "subject": "Booking Confirmation - BK20260511001",
+    "body": "We are pleased to confirm your booking.\nBooking No: BK20260511001\nVessel: COSCO SHIPPING STAR\nVoyage: 023E\nPort of Loading: Shanghai\nPort of Discharge: Rotterdam\nETD: 2026-05-15\nETA: 2026-05-28\nCarrier: COSCO\nContainers: CSLU1234567 (40HC), CSLU7654321 (20GP)",
+    "received_at": "2026-05-11T08:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "booking_confirmation",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-002",
+    "from": "operations@maersk.com",
+    "subject": "Booking Confirmed - MAEU20260512002",
+    "body": "Booking has been confirmed.\nBooking Reference: MAEU20260512002\nVessel: MAERSK MCKINNEY MOLLER\nVoyage: 147W\nLoad Port: Shenzhen (Yantian)\nDischarge Port: Hamburg\nEstimated Departure: 2026-05-20\nEstimated Arrival: 2026-06-05\nContainers: MSKU9988776, MSKU4433221\nCommodity: Electronics",
+    "received_at": "2026-05-12T09:30:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "booking_confirmation",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-003",
+    "from": "reservations@msc.com",
+    "subject": "MSC Booking Acknowledgment - MSCU20260513003",
+    "body": "Thank you for your reservation.\nBooking Number: MSCU20260513003\nVessel: MSC IRINA\nVoyage: 056E\nPort of Loading: Ningbo\nPort of Discharge: Long Beach\nETD: 2026-05-22\nETA: 2026-06-12\nCargo: 2 x 40HC Containers\nWeight: 28,500 KGS\nStatus: CONFIRMED",
+    "received_at": "2026-05-13T10:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "booking_confirmation",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-004",
+    "from": "booking@evergreen-line.com",
+    "subject": "Evergreen Booking Confirmation - EGLV20260514004",
+    "body": "BOOKING CONFIRMATION\n====================\nBooking No: EGLV20260514004\nVessel: EVER ALOT\nVoyage: 078E-123W\nPOL: Kaohsiung\nPOD: Los Angeles\nETD: 2026-05-25\nETA: 2026-06-08\nContainer: EISU5566778 (20GP)\nPickup Location: Kaohsiung Container Terminal\nRemarks: Please arrange empty pickup 3 days prior to cut-off.",
+    "received_at": "2026-05-14T11:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "booking_confirmation",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-005",
+    "from": "scheduling@one-line.com",
+    "subject": "ONE Booking Confirmation - ONEU20260515005",
+    "body": "Booking Confirmation\nOcean Network Express\n\nDear Shipper,\n\nYour booking has been confirmed as follows:\n- Booking #: ONEU20260515005\n- Vessel: ONE HORIZON\n- Voyage: 215E\n- Origin: Tokyo\n- Destination: Rotterdam\n- ETD: 2026-05-28\n- ETA: 2026-06-18\n- Containers: ONSU8899001 (40HQ)\n- Commodity: Auto Parts\n\nPlease ensure cargo is gated in by 2026-05-26 12:00.",
+    "received_at": "2026-05-15T12:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "booking_confirmation",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-006",
+    "from": "notifications@cosco.com",
+    "subject": "Arrival Notice - Vessel COSCO PRIDE V.045E 抵达通知",
+    "body": "ARRIVAL NOTICE\n==============\nDear Customer,\n\nYour shipment has arrived at destination.\n\nVessel: COSCO PRIDE\nVoyage: 045E\nPort: Rotterdam\nATA: 2026-05-16 06:30\n\nContainers:\n  CSMU1133557 - 40HC\n  CSMU2244668 - 20GP\n\nPlease arrange customs clearance and pick-up.\n\n感谢您选择中远海运！",
+    "received_at": "2026-05-16T07:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "arrival_notice",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-007",
+    "from": "ops@maersk.com",
+    "subject": "Cargo Arrival Notice - Container MSKU8877665",
+    "body": "Cargo Arrival Notification\n\nCustomer: ABC Trading Co.\nContainer: MSKU8877665\nVessel: MAERSK HOUSTON\nVoyage: 312W\nPort of Discharge: Hamburg\nArrival Date: 2026-05-18\n\nYour container has been discharged and is available for pickup.\n\nDemurrage free time: 7 calendar days\nPlease contact your forwarder for release procedures.",
+    "received_at": "2026-05-18T08:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "arrival_notice",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-008",
+    "from": "cargo.ops@msc.com",
+    "subject": "MSC 到港通知 - MSC VANDYA FA233W",
+    "body": "到港通知\n========\n\n尊敬的客户：\n您的货物已抵达目的港。\n\n船名: MSC VANDYA\n航次: FA233W\n目的港: 上海港\n预计抵港: 2026-05-20\n\n集装箱:\n  MSCU9988776 - 40HC\n  MSCU1122334 - 20GP\n\n请安排清关和提货。如有疑问请联系客服。",
+    "received_at": "2026-05-20T06:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "arrival_notice",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-009",
+    "from": "notify@hapag-lloyd.com",
+    "subject": "Arrival Advice - HLCU20260521009",
+    "body": "Arrival Advice\n==============\n\nDear Valued Customer,\n\nPlease be advised that the following shipment has arrived:\n\nB/L: HLCU20260521009\nVessel: HAPAG LLOYD BRAVE\nVoyage: 078W\nPort: Hamburg\nArrived: 2026-05-21\n\nContainers:\n  HLXU5566778 (40HC) - Seal: HL123456\n\nPlease note that demurrage will apply after 5 free days.",
+    "received_at": "2026-05-21T09:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "arrival_notice",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-010",
+    "from": "discharge@evergreen-line.com",
+    "subject": "Discharge Notice / 卸船通知 - Container EISU9988776",
+    "body": "卸船通知 - DISCHARGE NOTICE\n\nContainer: EISU9988776\nVessel: EVER FORCE\nVoyage: 089W\nPort of Discharge: Kaohsiung\nDischarged: 2026-05-22 14:30\n\nContainer available for pickup from: 2026-05-23 08:00\nLocation: Kaohsiung Terminal 5\n\nThank you for shipping with Evergreen.",
+    "received_at": "2026-05-22T15:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "arrival_notice",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-011",
+    "from": "documents@cosco.com",
+    "subject": "Bill of Lading - COSU20260523001 (已装船提单)",
+    "body": "SHIPPED BILL OF LADING\n======================\n\nB/L No: COSU20260523001\nShipper: Shanghai Electronics Co., Ltd.\nConsignee: Rotterdam Imports BV\n\nVessel: COSCO PROSPERITY\nVoyage: 034E\n\nPort of Loading: Shanghai\nPort of Discharge: Rotterdam\n\nContainer No. / Seal No.\nCSLU4455667 (40HC) / SEAL-ABC-123\nCSMU7788990 (40HC) / SEAL-DEF-456\n\nGross Weight: 24,500 KGS\nMeasurement: 68 CBM\n\nPlace and Date of Issue: Shanghai, 2026-05-23\n\nFreight: Prepaid\n\nSigned for the Carrier,",
+    "received_at": "2026-05-23T10:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "bill_of_lading",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-012",
+    "from": "bills@maersk.com",
+    "subject": "Bill of Lading - MAEU9988776655 (Telex Release)",
+    "body": "MAERSK BILL OF LADING\n=====================\n\nBill of Lading No: MAEU9988776655\n\nShipper: Shenzhen Manufacturing Ltd.\nConsignee: Hamburg Distribution GmbH\nNotify Party: Same as Consignee\n\nVessel/Voyage: MAERSK SEOUL / 215W\n\nPort of Loading: Yantian, China\nPort of Discharge: Hamburg, Germany\n\nContainers & Cargo:\n  MSKU5566778 (40HC) - LED Displays - 18,000 KGS\n\nTOTAL: ONE (1) CONTAINER ONLY\n\nShipped on Board Date: 2026-05-18\n\nPlace of Issue: Yantian\n\nThis is a TELEX RELEASE. No original B/L required.",
+    "received_at": "2026-05-24T10:30:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "bill_of_lading",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-013",
+    "from": "docs@msc.com",
+    "subject": "MSC Bill of Lading - MSCU4455667",
+    "body": "MSC BILL OF LADING\n\nB/L Number: MSCU4455667\n\nShipper: Ningbo Textile Import & Export Co.\nConsignee: New York Garments Inc.\n\nVessel: MSC ALESSIA\nVoyage: FA456E\n\nPort of Loading: Ningbo\nPort of Discharge: New York\n\nContainer No.\tType\tWeight\tSeal\nMSCU9900112\t40HC\t22,300 KGS\tMSC123456\nMSCU8800223\t20GP\t12,100 KGS\tMSC789012\n\nTotal: 2 Containers\n\nFreight Charges: Collect\n\nDate of Issue: 2026-05-20\nNumber of Original B/L: THREE (3)",
+    "received_at": "2026-05-25T11:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "bill_of_lading",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-014",
+    "from": "bl@one-line.com",
+    "subject": "Bill of Lading - ONEBL998877 - Ocean Network Express",
+    "body": "Ocean Network Express\nBILL OF LADING\n\nB/L No: ONEBL998877\n\nShipper: Tokyo Motor Parts Ltd.\nConsignee: Antwerp Logistics NV\n\nVessel: ONE MILESTONE\nVoyage: 178E\n\nPort of Loading: Tokyo, Japan\nPort of Discharge: Antwerp, Belgium\n\nContainers:\n  ONSU6688990 (40HC) - Automobile Parts - 26,500 KGS\n\nShipped on Board: May 19, 2026\n\nThis B/L is subject to the Hague-Visby Rules.\n\nPlace of Issue: Tokyo",
+    "received_at": "2026-05-26T11:30:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "bill_of_lading",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-015",
+    "from": "docs@hapag-lloyd.com",
+    "subject": "Hapag-Lloyd BL - HLCU1234567 (Express Bill)",
+    "body": "Hapag-Lloyd Express Bill of Lading\n\nB/L No: HLCU1234567\n\nShipper: Qingdao Chemicals Inc.\nConsignee: Rotterdam Chemicals GmbH\n\nVessel: HAPAG LLOYD AGILE\nVoyage: 102W\n\nPort of Loading: Qingdao\nPort of Discharge: Rotterdam\n\nContainer: HLXU3344556 (40HC)\nCargo: Chemical Products - UN 3082\nNet Weight: 20,000 KGS\n\nShipped on Board: 2026-05-22\n\nEXPRESS BILL - NON-NEGOTIABLE",
+    "received_at": "2026-05-27T12:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "bill_of_lading",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-016",
+    "from": "quotes@cosco.com",
+    "subject": "Freight Rate Quote - Shanghai to Hamburg (有效期至6月底)",
+    "body": "Freight Rate Quote\n===================\n\nDear Customer,\n\nThank you for your inquiry. Please find our competitive rates below:\n\nRoute: Shanghai → Hamburg\nCarrier: COSCO\n\n| Container Type | Rate (USD) | Validity |\n|---------------|------------|----------|\n| 20GP         | 1,200      | Jun 2026 |\n| 40HC         | 1,850      | Jun 2026 |\n| 40HR         | 2,100      | Jun 2026 |\n\nTransit Time: 28-30 days\nFrequency: Weekly\n\nSubject to space availability.\n\nBest regards,\nCOSCO Rate Desk",
+    "received_at": "2026-05-28T08:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "rate_quote",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-017",
+    "from": "pricing@maersk.com",
+    "subject": "Maersk Spot Rate - Shenzhen to Rotterdam",
+    "body": "Maersk Spot Rate\n\nDear Customer,\n\nHere is your requested spot rate:\n\nOrigin: Shenzhen (Yantian)\nDestination: Rotterdam\n\nProduct: MAERSK SPOT\n\nEquipment: 40 Dry High Cube\nRate: USD 2,050\nValidity: 2026-06-01 to 2026-06-15\n\nIncludes: Ocean Freight, Bunker Adjustment Factor (BAF)\nExcludes: THC, Documentation Fee, Customs Clearance\n\nBook now at maersk.com/spot.",
+    "received_at": "2026-05-29T09:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "rate_quote",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-018",
+    "from": "sales@msc.com",
+    "subject": "MSC 最新运价 - 宁波到洛杉矶",
+    "body": "尊敬的客户：\n\n以下是 MSC 为您提供的 2026 年 6 月运价：\n\n航线: 宁波 (Ningbo) → 洛杉矶 (Los Angeles)\n\n| 箱型 | 海运费 (USD) | 有效期 |\n|------|-------------|--------|\n| 20GP | 1,350       | 2026-06 月份 |\n| 40HC | 1,950       | 2026-06 月份 |\n| 40HQ | 2,250       | 2026-06 月份 |\n\n* 不含 THC、文件费等附加费\n* 需提前两周订舱\n\n如有意向请联系您的客户经理。",
+    "received_at": "2026-05-30T10:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "rate_quote",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-019",
+    "from": "rates@evergreen-line.com",
+    "subject": "Evergreen FAK Rates - June 2026 Valid",
+    "body": "EVERGREEN LINE\nFAK RATE SHEET - JUNE 2026\n\nDear Customer,\n\nPlease find our Freight All Kinds (FAK) rates effective June 2026.\n\n| Trade Lane              | 20GP   | 40HC   | 40HR   |\n|------------------------|--------|--------|--------|\n| Shanghai → LAX         | 1,500  | 2,000  | 2,300  |\n| Shanghai → Hamburg     | 1,400  | 1,850  | 2,150  |\n| Shanghai → Rotterdam   | 1,350  | 1,800  | 2,100  |\n| Kaohsiung → Long Beach | 1,450  | 1,900  | 2,200  |\n\nAll rates in USD. Validity: June 1 - June 30, 2026.\n\nCommodity restrictions may apply.\n\nFor bookings, visit our website.",
+    "received_at": "2026-05-31T08:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "rate_quote",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "shipping-020",
+    "from": "quotes@one-line.com",
+    "subject": "ONE Quote: Kobe to Hamburg — Competitive Rates",
+    "body": "Dear Customer,\n\nThank you for selecting Ocean Network Express.\n\nPlease find below our quotation for the requested route:\n\nRoute: Kobe, Japan → Hamburg, Germany\n\n| Equipment | Rate (USD) | THC (EUR) | Total |\n|-----------|-----------|-----------|-------|\n| 20' Std   | 1,100     | 185       | ~1,285 |\n| 40' HC    | 1,700     | 275       | ~1,975 |\n| 40' HR    | 1,950     | 310       | ~2,260 |\n\nThis offer is valid for 14 days from today.\n\nTransit: 32 days\nFrequency: Weekly\n\nWe look forward to your booking.",
+    "received_at": "2026-06-01T09:00:00Z",
+    "expected": {
+      "category": "shipping",
+      "subtype": "rate_quote",
+      "min_confidence": 0.7
+    }
+  }
+]

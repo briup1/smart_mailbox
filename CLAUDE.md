@@ -1,5 +1,9 @@
 # Smart Mailbox
 
+
+## 要求
+1. 永远使用中文沟通
+
 ## Skill routing
 
 When the user's request matches an available skill, invoke it via the Skill tool. When in doubt, invoke the skill.

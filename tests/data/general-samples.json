@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gen-001",
+    "from": "hr@company.com",
+    "subject": "明日团建活动通知",
+    "body": "各位同事，明日下午3点我们将在公司楼下集合，进行季度团建活动。请准时出席。",
+    "received_at": "2026-05-11T06:00:00Z",
+    "expected_category": "other"
+  },
+  {
+    "id": "gen-002",
+    "from": "it@company.com",
+    "subject": "系统维护通知 - 本周六凌晨",
+    "body": "请注意：本周六凌晨2:00-4:00将进行系统维护，期间所有服务暂停。请提前做好准备。",
+    "received_at": "2026-05-10T07:00:00Z",
+    "expected_category": "other"
+  },
+  {
+    "id": "gen-003",
+    "from": "supplier@parts.com",
+    "subject": "零件报价单 - PO-2026-0512",
+    "body": "您好，根据您的询价，现报价如下：\n零件编号：P001，数量：100个，单价：¥25.00\n零件编号：P002，数量：50个，单价：¥48.50\n有效期：2026-05-31",
+    "received_at": "2026-05-09T08:00:00Z",
+    "expected_category": "other"
+  }
+]

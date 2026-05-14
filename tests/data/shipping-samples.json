@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ship-001",
+    "from": "booking@cosco.com",
+    "subject": "Booking Confirmation - BK20260511001",
+    "body": "We are pleased to confirm your booking.\nBooking No: BK20260511001\nVessel: COSCO SHIPPING STAR\nVoyage: 023E\nPort of Loading: Shanghai\nPort of Discharge: Rotterdam\nETD: 2026-05-15\nETA: 2026-05-28\nCarrier: COSCO\nContainers: CSLU1234567 (40HC), CSLU7654321 (20GP)",
+    "received_at": "2026-05-11T08:00:00Z",
+    "expected_category": "shipping",
+    "expected_subtype": "booking_confirmation"
+  },
+  {
+    "id": "ship-002",
+    "from": "operations@maersk.com",
+    "subject": "Arrival Notice - MSC GUAYMUS 045W",
+    "body": "Your shipment is arriving.\nVessel: MSC GUAYMUS\nVoyage: 045W\nPort of Discharge: Hamburg\nETA: 2026-06-02\nCarrier: Maersk\nContainers: MSKU9876543, MSKU1357924",
+    "received_at": "2026-05-10T09:00:00Z",
+    "expected_category": "shipping",
+    "expected_subtype": "arrival_notice"
+  },
+  {
+    "id": "ship-003",
+    "from": "docs@msc.com",
+    "subject": "Bill of Lading - MSCU20260515001",
+    "body": "Please find your Bill of Lading.\nB/L No: MSCU20260515001\nVessel: MSC GULSUN\nVoyage: 052W\nPort of Loading: Ningbo\nPort of Discharge: Felixstowe\nETD: 2026-05-20\nETA: 2026-06-15\nContainer: MSCU5566778",
+    "received_at": "2026-05-09T10:00:00Z",
+    "expected_category": "shipping",
+    "expected_subtype": "bill_of_lading"
+  },
+  {
+    "id": "ship-004",
+    "from": "rates@evergreen.com",
+    "subject": "Rate Quote - Shanghai to Los Angeles",
+    "body": "Rate quotation:\nOrigin: Shanghai\nDestination: Los Angeles\nCarrier: Evergreen\nRate: USD 1,850/40HC\nValidity: 2026-05-01 to 2026-05-31\nTransit Time: 14 days",
+    "received_at": "2026-05-08T11:00:00Z",
+    "expected_category": "shipping",
+    "expected_subtype": "rate_quote"
+  },
+  {
+    "id": "ship-005",
+    "from": "noreply@cma-cgm.com",
+    "subject": "到港通知 - CMA CGM MARCO POLO V.1234",
+    "body": "尊敬的客户，您的货物已到港。\n船名: CMA CGM MARCO POLO\n航次: 1234\n卸货港: 天津港\nETA: 2026-06-10\n集装箱: CMAU8765432, CMAU2345678\n请安排提货及报关。",
+    "received_at": "2026-05-07T12:00:00Z",
+    "expected_category": "shipping",
+    "expected_subtype": "arrival_notice"
+  }
+]

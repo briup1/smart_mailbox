@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ad-001",
+    "from": "newsletter@alibaba.com",
+    "subject": "限时优惠！采购季特惠来袭",
+    "body": "亲爱的客户，我们的限时促销活动已经开始！享受高达50%的折扣，还有免费试用机会。立即订阅获取更多优惠信息。退订请点击下方链接。",
+    "received_at": "2026-05-11T07:00:00Z",
+    "expected_category": "advertisement"
+  },
+  {
+    "id": "ad-002",
+    "from": "promo@shipping-software.com",
+    "subject": "Free Trial: AI-Powered Shipping Management",
+    "body": "Supercharge your shipping operations! Try our AI-powered platform FREE for 30 days. No credit card required. Unsubscribe at any time.",
+    "received_at": "2026-05-10T08:00:00Z",
+    "expected_category": "advertisement"
+  },
+  {
+    "id": "ad-003",
+    "from": "marketing@dhl.com",
+    "subject": "DHL Express 新客户专属优惠",
+    "body": "成为DHL Express新客户，首月享受20%运费折扣！营销活动有效期至2026年6月30日。",
+    "received_at": "2026-05-09T09:00:00Z",
+    "expected_category": "advertisement"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "message_id": "general-001",
+    "from": "hr@company.com",
+    "subject": "办公室搬迁通知 - 下月起办公地点变更",
+    "body": "各位同事：\n\n公司将于2026年6月1日起搬迁至新办公地点。\n新地址：上海市浦东新区陆家嘴金融中心32层\n\n搬迁期间IT部门将协助大家打包和迁移设备。如有问题请联系行政部。\n\n谢谢配合！\n人力资源部",
+    "received_at": "2026-05-11T06:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-002",
+    "from": "xiaoming@personal-email.com",
+    "subject": "周末聚餐 - 周六晚上有空吗？",
+    "body": "老张，\n\n周六晚上有空吗？我们几个老同学想聚一下，地点在南京路的那家火锅店，晚上6点。\n\n小王也会来，好久没见他了。\n\n能来的话回复一下！\n\n小明",
+    "received_at": "2026-05-12T07:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-003",
+    "from": "it-support@company.com",
+    "subject": "密码过期提醒 - 请于7天内更新您的密码",
+    "body": "This is an automated reminder.\n\nYour system password will expire in 7 days. Please update your password before 2026-05-26.\n\nTo reset your password, visit: https://company.com/reset\n\nIf you have any issues, contact IT Support.\n\nIT Support Team",
+    "received_at": "2026-05-13T08:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-004",
+    "from": "team-lead@company.com",
+    "subject": "关于Q2项目进度报告的截止日期",
+    "body": "大家好，\n\n请各位在5月25日前提交Q2项目进度报告。报告模板已上传至公司内网。\n\n内容包括：\n1. 已完成的工作\n2. 遇到的问题\n3. 下阶段计划\n\n如有延期请提前通知。\n\n谢谢！\n项目组",
+    "received_at": "2026-05-14T09:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-005",
+    "from": "bank@bank-of-china.com",
+    "subject": "您的银行卡账单 - 2026年4月",
+    "body": "尊敬的客户：\n\n以下是您在中国银行的信用卡2026年4月份账单。\n\n账单金额：¥3,256.80\n最低还款额：¥325.68\n到期还款日：2026-05-20\n\n如已还款，请忽略此邮件。\n\n如有疑问，请联系客服95566。\n\n此邮件为系统自动发送，请勿回复。",
+    "received_at": "2026-05-15T10:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-006",
+    "from": "support@cloud-platform.com",
+    "subject": "服务状态更新 - 中国区网络已恢复",
+    "body": "Subject: Service Restoration Notification - China Region\n\nDear Customer,\n\nWe have completed the investigation and restoration of the network issue affecting the China region.\n\nIncident ID: INC-2026-0516\nDuration: 2026-05-16 02:00 UTC to 2026-05-16 04:30 UTC\nRoot Cause: DNS configuration error\n\nAll services are now operating normally. We apologize for any inconvenience.\n\nCloud Platform Team",
+    "received_at": "2026-05-16T05:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-007",
+    "from": "customer-service@air-china.com",
+    "subject": "您的航班CA1234已确认 - 北京→上海 6月1日",
+    "body": "尊敬的旅客：\n\n您的航班已确认。\n\n航班号：CA1234\n日期：2026年6月1日\n行程：北京首都T3 → 上海浦东T2\n起飞：08:30\n到达：10:45\n\n电子票号：999-8765432109\n座位：12A\n\n请提前2小时到达机场办理值机手续。\n\n中国国际航空公司",
+    "received_at": "2026-05-17T11:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-008",
+    "from": "notifications@github.com",
+    "subject": "Re: [smart-mailbox] Pull Request #42: fix/rate-parser-edge-case",
+    "body": "@developer commented on pull request #42:\n\nThe rate parser edge case for mid-month validity dates looks good, but can we add a test for the Dec/Jan year boundary scenario?\n\n—\nReply to this email directly or view it on GitHub.",
+    "received_at": "2026-05-18T12:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-009",
+    "from": "caroline@freelance.com",
+    "subject": "Invoice #INV-2026-005 - Website Translation Project",
+    "body": "Dear Client,\n\nPlease find attached invoice #INV-2026-005 for the completed Website Translation Project.\n\nAmount Due: USD 1,500.00\nDue Date: 2026-06-01\nPayment Terms: Net 15\n\nBank Details:\nBank: Citibank\nAccount: 123456789\nRouting: 987654321\n\nThank you for your business!\n\nBest regards,\nCaroline",
+    "received_at": "2026-05-19T13:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "message_id": "general-010",
+    "from": "zhaopin@tech-company.com",
+    "subject": "面试邀请 - 高级软件工程师职位 - Smart Mailbox Project",
+    "body": "尊敬的张先生：\n\n感谢您投递我公司的高级软件工程师职位。\n\n我们很高兴邀请您参加面试：\n时间：2026年5月25日 14:00\n地点：北京市海淀区中关村科技大厦15层\n形式：技术面试 + 系统设计\n时长：约90分钟\n\n请回复此邮件确认参加。\n\n人力资源部\n北京智联科技有限公司",
+    "received_at": "2026-05-20T14:00:00Z",
+    "expected": {
+      "category": "other",
+      "min_confidence": 0.7
+    }
+  }
+]
